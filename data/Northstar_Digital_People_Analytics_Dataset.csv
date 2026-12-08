@@ -1,0 +1,201 @@
+Employee_ID,Department,Job_Level,Employment_Type,Hire_Date,Location,Exit_Date,Exit_Type
+NSD0001,Technology,Entry,Permanent,2022-01-11,Remote,,
+NSD0002,Marketing,Senior,Contract,2024-02-02,Singapore,,
+NSD0003,Technology,Mid,Permanent,2026-01-24,Singapore,,
+NSD0004,Technology,Mid,Permanent,2024-10-19,Singapore,,
+NSD0005,Operations,Senior,Permanent,2023-12-20,Singapore,2025-12-30,Voluntary
+NSD0006,Technology,Senior,Permanent,2026-06-22,Singapore,2026-07-05,Voluntary
+NSD0007,Human Resources,Senior,Permanent,2025-11-27,Singapore,,
+NSD0008,Sales,Manager,Contract,2023-08-08,Singapore,2024-10-27,Involuntary
+NSD0009,Technology,Entry,Permanent,2023-07-13,Kuala Lumpur,,
+NSD0010,Marketing,Mid,Permanent,2024-12-31,Singapore,,
+NSD0011,Marketing,Mid,Permanent,2026-02-19,Singapore,,
+NSD0012,Marketing,Senior,Permanent,2025-06-24,Singapore,,
+NSD0013,Finance,Entry,Permanent,2024-12-31,Singapore,,
+NSD0014,Technology,Mid,Permanent,2024-09-02,Singapore,,
+NSD0015,Technology,Mid,Contract,2022-10-23,Singapore,2023-09-14,Involuntary
+NSD0016,Technology,Senior,Contract,2025-06-18,Singapore,,
+NSD0017,Technology,Mid,Contract,2023-08-14,Remote,2025-05-11,Voluntary
+NSD0018,Marketing,Senior,Permanent,2022-04-04,Remote,,
+NSD0019,Technology,Mid,Permanent,2024-02-11,Remote,,
+NSD0020,Technology,Mid,Permanent,2022-09-27,Remote,2023-05-10,Involuntary
+NSD0021,Marketing,Entry,Permanent,2026-10-01,Kuala Lumpur,,
+NSD0022,Finance,Mid,Permanent,2024-11-08,Singapore,,
+NSD0023,Technology,Manager,Permanent,2023-07-05,Kuala Lumpur,,
+NSD0024,Sales,Mid,Contract,2023-05-01,Singapore,,
+NSD0025,Finance,Entry,Permanent,2023-01-05,Singapore,,
+NSD0026,Operations,Senior,Contract,2026-02-18,Singapore,,
+NSD0027,Finance,Entry,Permanent,2024-07-22,Singapore,,
+NSD0028,Operations,Mid,Permanent,2025-07-16,Singapore,,
+NSD0029,Sales,Entry,Permanent,2025-08-04,Remote,,
+NSD0030,Finance,Manager,Permanent,2026-03-06,Kuala Lumpur,2026-09-16,Voluntary
+NSD0031,Technology,Mid,Permanent,2024-10-06,Singapore,,
+NSD0032,Marketing,Entry,Permanent,2026-02-06,Singapore,,
+NSD0033,Marketing,Entry,Permanent,2023-11-02,Singapore,2024-01-02,Voluntary
+NSD0034,Marketing,Manager,Permanent,2023-10-16,Singapore,,
+NSD0035,Operations,Entry,Contract,2025-09-06,Singapore,2026-02-22,Voluntary
+NSD0036,Marketing,Manager,Contract,2022-06-13,Singapore,2023-12-14,Voluntary
+NSD0037,Technology,Senior,Permanent,2024-12-24,Kuala Lumpur,,
+NSD0038,Human Resources,Mid,Permanent,2023-12-08,Singapore,2024-11-02,Voluntary
+NSD0039,Technology,Mid,Permanent,2023-07-03,Singapore,,
+NSD0040,Technology,Entry,Permanent,2024-08-16,Singapore,,
+NSD0041,Technology,Mid,Permanent,2026-04-13,Remote,,
+NSD0042,Marketing,Entry,Permanent,2024-02-25,Singapore,,
+NSD0043,Marketing,Mid,Permanent,2025-12-17,Singapore,,
+NSD0044,Technology,Entry,Permanent,2026-04-12,Remote,,
+NSD0045,Operations,Mid,Permanent,2025-09-22,Singapore,2026-03-11,Voluntary
+NSD0046,Sales,Mid,Permanent,2026-02-03,Singapore,2026-11-09,Involuntary
+NSD0047,Sales,Senior,Permanent,2024-02-25,Singapore,2026-06-04,Voluntary
+NSD0048,Human Resources,Entry,Permanent,2024-01-12,Singapore,2026-06-19,Voluntary
+NSD0049,Technology,Entry,Permanent,2026-02-05,Kuala Lumpur,,
+NSD0050,Human Resources,Senior,Permanent,2023-01-18,Singapore,,
+NSD0051,Operations,Mid,Permanent,2024-02-15,Kuala Lumpur,,
+NSD0052,Marketing,Entry,Contract,2024-07-27,Singapore,,
+NSD0053,Sales,Mid,Permanent,2024-04-17,Singapore,,
+NSD0054,Finance,Senior,Permanent,2025-06-09,Singapore,,
+NSD0055,Marketing,Mid,Permanent,2025-01-10,Singapore,,
+NSD0056,Technology,Mid,Contract,2026-01-19,Singapore,2026-05-25,Voluntary
+NSD0057,Technology,Mid,Permanent,2026-04-24,Singapore,,
+NSD0058,Technology,Entry,Permanent,2025-08-12,Singapore,2025-12-25,Voluntary
+NSD0059,Operations,Senior,Permanent,2024-06-06,Kuala Lumpur,,
+NSD0060,Sales,Manager,Permanent,2026-09-06,Singapore,,
+NSD0061,Finance,Manager,Permanent,2023-06-12,Singapore,,
+NSD0062,Technology,Senior,Permanent,2024-02-19,Kuala Lumpur,,
+NSD0063,Technology,Senior,Permanent,2022-08-08,Remote,,
+NSD0064,Operations,Mid,Permanent,2024-01-31,Singapore,,
+NSD0065,Operations,Mid,Permanent,2023-09-20,Singapore,,
+NSD0066,Sales,Manager,Permanent,2026-07-30,Kuala Lumpur,,
+NSD0067,Technology,Mid,Permanent,2026-08-26,Remote,,
+NSD0068,Operations,Manager,Permanent,2023-10-20,Singapore,,
+NSD0069,Sales,Manager,Permanent,2024-12-01,Singapore,,
+NSD0070,Technology,Entry,Contract,2026-10-21,Kuala Lumpur,2026-11-10,Voluntary
+NSD0071,Sales,Mid,Contract,2024-10-01,Kuala Lumpur,,
+NSD0072,Operations,Entry,Permanent,2024-07-17,Singapore,,
+NSD0073,Sales,Mid,Permanent,2025-09-25,Singapore,,
+NSD0074,Operations,Mid,Contract,2026-06-02,Kuala Lumpur,,
+NSD0075,Sales,Mid,Permanent,2022-07-15,Singapore,,
+NSD0076,Finance,Manager,Permanent,2024-01-07,Kuala Lumpur,2026-01-08,Involuntary
+NSD0077,Technology,Mid,Permanent,2024-08-13,Singapore,,
+NSD0078,Marketing,Mid,Permanent,2024-03-23,Remote,,
+NSD0079,Human Resources,Mid,Permanent,2022-07-25,Singapore,,
+NSD0080,Human Resources,Mid,Permanent,2024-08-01,Singapore,,
+NSD0081,Finance,Senior,Permanent,2026-10-16,Singapore,,
+NSD0082,Technology,Mid,Permanent,2026-05-09,Kuala Lumpur,,
+NSD0083,Operations,Mid,Permanent,2026-02-16,Kuala Lumpur,2026-11-18,Voluntary
+NSD0084,Technology,Entry,Permanent,2022-12-27,Singapore,,
+NSD0085,Technology,Entry,Permanent,2024-08-02,Remote,2025-08-28,Voluntary
+NSD0086,Marketing,Entry,Permanent,2026-03-11,Singapore,,
+NSD0087,Marketing,Mid,Permanent,2025-10-18,Singapore,,
+NSD0088,Finance,Manager,Permanent,2023-10-30,Singapore,,
+NSD0089,Finance,Mid,Permanent,2022-03-02,Kuala Lumpur,,
+NSD0090,Technology,Mid,Permanent,2022-05-17,Singapore,2023-04-30,Voluntary
+NSD0091,Technology,Mid,Permanent,2024-08-14,Singapore,,
+NSD0092,Operations,Manager,Permanent,2022-06-04,Singapore,,
+NSD0093,Technology,Entry,Permanent,2026-02-14,Singapore,,
+NSD0094,Sales,Entry,Permanent,2025-08-28,Kuala Lumpur,,
+NSD0095,Operations,Manager,Permanent,2026-06-15,Kuala Lumpur,,
+NSD0096,Technology,Senior,Permanent,2024-07-06,Singapore,,
+NSD0097,Sales,Entry,Permanent,2025-11-11,Singapore,,
+NSD0098,Marketing,Senior,Permanent,2024-06-10,Remote,,
+NSD0099,Sales,Senior,Permanent,2026-08-09,Singapore,,
+NSD0100,Technology,Mid,Permanent,2025-08-23,Kuala Lumpur,,
+NSD0101,Finance,Entry,Permanent,2025-10-06,Singapore,,
+NSD0102,Operations,Mid,Contract,2025-05-06,Singapore,2026-10-14,Voluntary
+NSD0103,Operations,Mid,Permanent,2024-03-02,Singapore,,
+NSD0104,Human Resources,Mid,Permanent,2022-08-14,Singapore,,
+NSD0105,Finance,Mid,Permanent,2023-10-14,Remote,,
+NSD0106,Marketing,Senior,Permanent,2024-11-02,Singapore,,
+NSD0107,Technology,Manager,Permanent,2025-06-10,Remote,2025-11-18,Voluntary
+NSD0108,Sales,Mid,Permanent,2025-10-02,Singapore,,
+NSD0109,Technology,Manager,Permanent,2025-12-23,Singapore,,
+NSD0110,Technology,Entry,Permanent,2025-10-03,Singapore,,
+NSD0111,Sales,Manager,Contract,2026-03-23,Singapore,,
+NSD0112,Human Resources,Mid,Contract,2026-02-04,Singapore,2026-04-19,Voluntary
+NSD0113,Operations,Mid,Permanent,2023-08-09,Singapore,,
+NSD0114,Technology,Senior,Permanent,2022-05-25,Singapore,,
+NSD0115,Technology,Senior,Permanent,2024-03-08,Singapore,,
+NSD0116,Sales,Entry,Permanent,2024-11-20,Singapore,2026-09-20,Voluntary
+NSD0117,Operations,Mid,Permanent,2023-08-22,Singapore,,
+NSD0118,Technology,Mid,Permanent,2025-08-14,Singapore,,
+NSD0119,Marketing,Entry,Permanent,2023-01-08,Kuala Lumpur,,
+NSD0120,Technology,Mid,Permanent,2022-02-09,Kuala Lumpur,,
+NSD0121,Technology,Mid,Permanent,2024-09-10,Singapore,,
+NSD0122,Finance,Senior,Permanent,2023-05-07,Singapore,,
+NSD0123,Technology,Manager,Permanent,2025-09-22,Remote,2026-04-22,Voluntary
+NSD0124,Operations,Mid,Contract,2023-04-04,Singapore,,
+NSD0125,Operations,Mid,Permanent,2023-10-23,Singapore,,
+NSD0126,Technology,Mid,Permanent,2025-07-02,Kuala Lumpur,,
+NSD0127,Technology,Manager,Permanent,2023-01-06,Singapore,,
+NSD0128,Finance,Senior,Permanent,2025-03-31,Singapore,,
+NSD0129,Finance,Mid,Permanent,2026-02-13,Singapore,2026-09-02,Involuntary
+NSD0130,Technology,Entry,Permanent,2022-07-23,Singapore,,
+NSD0131,Technology,Senior,Contract,2025-03-24,Singapore,,
+NSD0132,Operations,Entry,Permanent,2025-04-03,Singapore,,
+NSD0133,Marketing,Mid,Permanent,2026-03-06,Kuala Lumpur,,
+NSD0134,Technology,Entry,Permanent,2023-04-07,Singapore,,
+NSD0135,Human Resources,Mid,Permanent,2025-06-05,Singapore,2025-11-20,Involuntary
+NSD0136,Human Resources,Senior,Contract,2024-05-04,Singapore,2025-05-19,Voluntary
+NSD0137,Operations,Senior,Permanent,2023-12-23,Singapore,2024-05-11,Voluntary
+NSD0138,Human Resources,Mid,Permanent,2025-11-12,Remote,,
+NSD0139,Marketing,Mid,Permanent,2026-03-05,Singapore,,
+NSD0140,Human Resources,Mid,Permanent,2024-09-27,Singapore,,
+NSD0141,Operations,Manager,Permanent,2025-09-18,Singapore,,
+NSD0142,Sales,Entry,Permanent,2025-12-03,Singapore,,
+NSD0143,Marketing,Mid,Permanent,2026-07-24,Singapore,,
+NSD0144,Human Resources,Mid,Permanent,2024-01-26,Remote,,
+NSD0145,Technology,Mid,Permanent,2026-06-26,Remote,2026-10-13,Voluntary
+NSD0146,Sales,Senior,Contract,2026-04-11,Singapore,2026-09-17,Involuntary
+NSD0147,Sales,Senior,Permanent,2024-12-25,Singapore,2025-02-17,Voluntary
+NSD0148,Sales,Mid,Permanent,2024-01-29,Singapore,2024-10-11,Voluntary
+NSD0149,Marketing,Manager,Permanent,2023-03-04,Remote,,
+NSD0150,Technology,Mid,Permanent,2023-11-08,Singapore,,
+NSD0151,Operations,Mid,Permanent,2026-07-29,Kuala Lumpur,,
+NSD0152,Technology,Mid,Permanent,2024-03-16,Singapore,,
+NSD0153,Sales,Mid,Permanent,2024-02-16,Singapore,,
+NSD0154,Technology,Mid,Permanent,2025-03-13,Singapore,2026-04-13,Voluntary
+NSD0155,Finance,Mid,Permanent,2025-05-22,Singapore,,
+NSD0156,Finance,Senior,Permanent,2025-02-12,Singapore,,
+NSD0157,Technology,Senior,Contract,2022-06-18,Kuala Lumpur,,
+NSD0158,Technology,Senior,Contract,2022-07-13,Singapore,,
+NSD0159,Operations,Mid,Permanent,2024-06-16,Singapore,,
+NSD0160,Sales,Mid,Permanent,2025-12-01,Singapore,,
+NSD0161,Human Resources,Senior,Permanent,2024-06-22,Singapore,,
+NSD0162,Technology,Entry,Permanent,2026-07-21,Singapore,,
+NSD0163,Operations,Entry,Permanent,2022-02-11,Singapore,2022-02-26,Involuntary
+NSD0164,Marketing,Senior,Permanent,2026-08-29,Singapore,,
+NSD0165,Technology,Senior,Permanent,2025-10-02,Remote,,
+NSD0166,Technology,Mid,Permanent,2025-07-03,Kuala Lumpur,2026-08-07,Voluntary
+NSD0167,Marketing,Entry,Permanent,2025-06-17,Singapore,,
+NSD0168,Technology,Entry,Permanent,2026-10-01,Singapore,,
+NSD0169,Technology,Entry,Permanent,2026-10-31,Singapore,2026-11-13,Voluntary
+NSD0170,Operations,Senior,Permanent,2022-07-03,Singapore,2025-07-11,Voluntary
+NSD0171,Operations,Senior,Permanent,2024-07-03,Kuala Lumpur,,
+NSD0172,Technology,Senior,Permanent,2026-03-15,Singapore,,
+NSD0173,Marketing,Mid,Permanent,2025-03-05,Singapore,,
+NSD0174,Marketing,Manager,Contract,2022-04-29,Singapore,2022-12-11,Voluntary
+NSD0175,Technology,Senior,Permanent,2025-05-26,Remote,,
+NSD0176,Operations,Senior,Contract,2023-05-17,Singapore,2024-01-17,Involuntary
+NSD0177,Sales,Entry,Contract,2022-12-17,Kuala Lumpur,,
+NSD0178,Technology,Entry,Permanent,2025-11-21,Kuala Lumpur,,
+NSD0179,Sales,Entry,Permanent,2024-10-19,Remote,,
+NSD0180,Finance,Manager,Permanent,2024-04-09,Singapore,,
+NSD0181,Sales,Entry,Permanent,2026-07-01,Remote,,
+NSD0182,Sales,Senior,Permanent,2026-09-21,Singapore,,
+NSD0183,Technology,Senior,Permanent,2023-10-14,Singapore,,
+NSD0184,Marketing,Senior,Permanent,2022-12-21,Singapore,,
+NSD0185,Sales,Entry,Permanent,2026-03-09,Singapore,2026-05-09,Voluntary
+NSD0186,Technology,Mid,Contract,2024-08-18,Remote,,
+NSD0187,Sales,Mid,Permanent,2026-04-07,Singapore,,
+NSD0188,Sales,Manager,Permanent,2023-08-08,Kuala Lumpur,2026-11-04,Voluntary
+NSD0189,Technology,Mid,Permanent,2026-05-31,Kuala Lumpur,,
+NSD0190,Marketing,Mid,Permanent,2024-04-18,Kuala Lumpur,,
+NSD0191,Technology,Mid,Permanent,2024-10-14,Singapore,,
+NSD0192,Technology,Manager,Contract,2024-09-20,Kuala Lumpur,,
+NSD0193,Technology,Mid,Contract,2024-09-30,Singapore,,
+NSD0194,Operations,Mid,Permanent,2026-02-01,Remote,2026-02-15,Voluntary
+NSD0195,Technology,Mid,Permanent,2024-08-26,Singapore,,
+NSD0196,Marketing,Entry,Permanent,2023-08-24,Remote,,
+NSD0197,Operations,Entry,Permanent,2026-09-23,Singapore,,
+NSD0198,Human Resources,Mid,Contract,2022-05-31,Singapore,,
+NSD0199,Technology,Entry,Permanent,2023-07-10,Singapore,,
+NSD0200,Technology,Senior,Permanent,2023-06-24,Singapore,,
